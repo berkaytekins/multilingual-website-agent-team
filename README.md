@@ -62,7 +62,7 @@ The content team follows one command, step by step, from a cannibalization check
 |---|---|---|---|
 | [post-performance-analyst](docs/agents/content-team.md#post-performance-analyst) | Cannibalization check before, query review after | Nothing | Sonnet |
 | [keyword-researcher](docs/agents/content-team.md#keyword-researcher) | Primary and secondary keywords, questions, a do-not-target list | Nothing | Sonnet |
-| [blog-writer](docs/agents/content-team.md#blog-writer) | The English draft, with no product in the body | One draft file | Sonnet |
+| [blog-writer](docs/agents/content-team.md#blog-writer) | The English article, with no product in the body | One article file | Sonnet |
 | [product-mapper](docs/agents/content-team.md#product-mapper) | The closing product section, and a claim audit | Brief and audit only | Sonnet |
 | [blog-translator](docs/agents/content-team.md#blog-translator) | Exactly the locale set the human decided | Translated files | Sonnet |
 | [blog-link-editor](docs/agents/content-team.md#blog-link-editor) | PASS or FAIL punch list: links, locales, meta length, style | Nothing | Sonnet |
@@ -82,7 +82,7 @@ The content team follows one command, step by step, from a cannibalization check
 
 ## Walkthrough
 
-A fake example: a new feature page.
+A worked example: a new feature page.
 
 1. The orchestrator builds the route and the components and writes the English copy.
 2. It asks `illustration-generator` for a hero illustration. The agent reads the design contract and the closest existing illustrations, writes the component, adds copy in six bundles with Turkish stand-ins, registers it in the preview page and runs its checks.
